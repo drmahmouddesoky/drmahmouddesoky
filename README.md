@@ -1,16 +1,21 @@
-## Hi there 👋
+# Mahmoud S Desoky
 
-<!--
-**drmahmouddesoky/drmahmouddesoky** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Consultant Internist / Hepatologist at Sultan Bin Abdulaziz Humanitarian City, Riyadh.
+Adjunct Assistant Professor, College of Medicine, Alfaisal University.
 
-Here are some ideas to get you started:
+## What I'm working on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Metabolic Liver Academy**: a free, bilingual (Arabic and English) education platform on fatty liver disease (MASLD/MASH).
+- **Tele-Hepatology Initiative** at SBAHC.
+
+## Please note
+
+These tools are for education. They do not replace a doctor's advice.
+I use AI to help build them, and I review the medical content myself.
+
+## Find me
+
+- Website: https://drmahmouddesoky.github.io
+- ORCID: https://orcid.org/0000-0002-1422-0886
+- LinkedIn: https://linkedin.com/in/drmahmoudaldesoky
+- YouTube: https://www.youtube.com/channel/UCNzyfqdKJP9BDp35L8eNxGA
